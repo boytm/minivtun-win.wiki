@@ -2,7 +2,7 @@
 这里我们采用 go 开发的 dnscrypt-proxy 搭建本地防污染的 DNS 服务器。
 跨平台的 unbound 只支持搭建 dnscrypt 的服务， dnsmasq 不支持 windows，
 
-* 下载二进制 https://github.com/jedisct1/dnscrypt-proxy/releases/download/2.0.14/dnscrypt-proxy-win32-2.0.14.zip ，并解压后，
+* 下载二进制 https://github.com/jedisct1/dnscrypt-proxy/releases/download/2.0.14/dnscrypt-proxy-win32-2.0.14.zip ，并解压
 
 * 下载配置 https://github.com/boytm/minivtun-win/releases/download/v0.1/dnscrypt-proxy_config.zip 并解压后放置在在程序 dnscrypt-proxy.exe 所在目录
 
