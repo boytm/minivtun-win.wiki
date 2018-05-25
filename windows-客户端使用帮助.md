@@ -5,7 +5,9 @@
 * 下载二进制 https://github.com/jedisct1/dnscrypt-proxy/releases/download/2.0.14/dnscrypt-proxy-win32-2.0.14.zip ，并解压后，
 
 * 下载配置 https://github.com/boytm/minivtun-win/releases/download/v0.1/dnscrypt-proxy_config.zip 并解压后放置在在程序 dnscrypt-proxy.exe 所在目录
+
 dnscrypt-proxy.toml 是 dnscrypt-proxy.exe 运行配置，里面定义了 DNScrypt 服务器
+
 forwad-rules.txt 定义了常见的 中国域名，会转发给 114.114.114.114 作解析，而其它域名会走 DNScrypt。其缓存策略是： 转发不会缓存，走 DNScrypt 的有缓存。此域名列表来自 https://github.com/felixonmars/dnsmasq-china-list 项目。
 
 * 以管理员运行 service-install.bat 脚本，将 dnscrypto-proxy 注册为服务，并启动该服务
@@ -41,7 +43,9 @@ route change 0.0.0.0 mask 0.0.0.0 10.7.0.1
 
 ## 退出 VPN
 * 恢复默认网关为 192.168.1.1，启动一个管理员命令行，运行
+```cmd
 route change 0.0.0.0 mask 0.0.0.0 192.168.1.1
+```
 
 * 结束 VPN 程序，在 tun.py 命令行里面按 CTRL+C 即可
 
